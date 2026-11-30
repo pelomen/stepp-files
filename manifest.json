@@ -1,0 +1,32 @@
+{
+  "java": {
+    "zip": "https://github.com/adoptium/temurin21-binaries/releases/download/jdk-21.0.13.1%2B2/OpenJDK21U-jre_x64_windows_hotspot_21.0.13.1_2.zip",
+    "sha256": "e15ee1e54a5a3b38027a09cedfa87bc3348d7dd3ce50866dd3d9671d7fffc6c1",
+    "size": 49108427
+  },
+  "mc": {
+    "id": "1.21.11",
+    "json": "https://piston-meta.mojang.com/v1/packages/956b9b8bbce1d125e058b3f9a813f3fd448f1793/1.21.11.json",
+    "sha1": "956b9b8bbce1d125e058b3f9a813f3fd448f1793"
+  },
+  "fabric": {
+    "loader": "0.20.1",
+    "profile": "https://meta.fabricmc.net/v2/versions/loader/1.21.11/0.20.1/profile/json"
+  },
+  "api": {
+    "jar": "https://cdn.modrinth.com/data/P7dR8mSH/versions/6qAuTtLR/fabric-api-0.141.6%2B1.21.11.jar",
+    "sha256": "bdff7fd7e220085cfad2ff9b1f40dde6534ae0b96cf378f97a374bc54cb9ed0f",
+    "size": 2426039
+  },
+  "client": {
+    "jar": "https://github.com/pelomen/stepp-files/releases/latest/download/step-client-1.0.0.jar",
+    "sha256": "490af768a8961e361ae560b6a3e7a5c8301254a77d8b49e74ca33cfa899ab98b",
+    "size": 43374667
+  },
+  "loader": {
+    "version": "0.1.0",
+    "url": "https://github.com/pelomen/stepp-files/releases/latest/download/stepp-loader.exe",
+    "sha256": "ed7e861fd4e910900058e5a9613970401334701ef4e2d63d2f5296540c495e85"
+  },
+  "sig": "961ef3909d70f8a57299fe817fdfbf79d5ddff05ac7eb6fb6062f210211d453d4316bb77f544203e4f6e85fcdea1d91ad1a9996cc741064c8948678e8097ab04"
+}
