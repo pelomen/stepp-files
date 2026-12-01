@@ -26,7 +26,7 @@
   "loader": {
     "version": "0.1.0",
     "url": "https://github.com/pelomen/stepp-files/releases/latest/download/stepp-loader.exe",
-    "sha256": "459b3daf85a163c86209c3292e4f051bb43c797cc4a39c9e36dbc86ea9559d4b"
+    "sha256": "65bf4f2497c14a4bb43406971cd3b6ea664c80ad795756b16af1ab19e76d0b0d"
   },
-  "sig": "64c9d0ca0e72301e1ec5cfe040002e51121cc6770217dae85a94e14ed201e4b66ef6cd7f5530486ac757f5b824f194b56691c113b6cde82c002a9a85e3ff8d09"
+  "sig": "3e319c3996f97a341f39a48a477f65922529dff31471996140cd8522b762069955702e06255fbc51d1bcac120ac5ada7a938b144445f62b7b87fd98fc7e14404"
 }
