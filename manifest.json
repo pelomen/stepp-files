@@ -20,13 +20,13 @@
   },
   "client": {
     "jar": "https://github.com/pelomen/stepp-files/releases/latest/download/step-client-1.0.0.jar",
-    "sha256": "490af768a8961e361ae560b6a3e7a5c8301254a77d8b49e74ca33cfa899ab98b",
-    "size": 43374667
+    "sha256": "426dcab4ea88fe682645621d42a2466d6b7400d943b1e56478309bf13cfad6f2",
+    "size": 38858283
   },
   "loader": {
-    "version": "0.1.0",
+    "version": "0.1.1",
     "url": "https://github.com/pelomen/stepp-files/releases/latest/download/stepp-loader.exe",
-    "sha256": "c8658340d278699bdccdfea82915c68e874bedc25d852fba12cece230ecd4d44"
+    "sha256": "32e0454e94012efdd4540b329bdbe086bb3bf92a10ba4ec67467f15dd54deb20"
   },
-  "sig": "00aa574fc0ca963822b9965dc7f277d96ef5d8d2aaddda826b95a40e9d3516714171e143d56af911f89580987b2f70168c39ce4f8538b5f9fbd80ce346ff59a1"
+  "sig": "438478d5339638ea09ac8e3fff664e6ba2ea42a213c0110d472c60734839f116035db95f007a8ea88dd423d79e9d7d205988d9fb4393b275033edaf18aa7b0f7"
 }
